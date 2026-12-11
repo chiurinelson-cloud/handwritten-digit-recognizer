@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+my_digits.json
+my_digit.*
+notepad app.py
